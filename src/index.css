@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* 기본 바디 스타일 – 온탈용 다크 테마 */
+@layer base {
+  body {
+    @apply m-0 bg-slate-950 text-slate-50 antialiased;
+  }
+}
+
+/* 필요하면 여기에 커스텀 유틸/컴포넌트 스타일 추가 */
